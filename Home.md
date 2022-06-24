@@ -12,3 +12,5 @@ LoNote is an app made for keeping important notes in personalized notebooks. Whe
 ## API Documentation (To be updated)
 
 ## State Shape (To be updated)
+
+## [State Shape](https://github.com/stuffy-doll/lonote/wiki/State-Shape)
