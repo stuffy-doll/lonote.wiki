@@ -4,3 +4,5 @@ LoNote is an app made for keeping important notes in personalized notebooks. Whe
 
 
 ## [Features List](https://github.com/stuffy-doll/lonote/wiki/Features-List)
+
+## [Database Schema](https://github.com/stuffy-doll/lonote/wiki/Database-Schema)
