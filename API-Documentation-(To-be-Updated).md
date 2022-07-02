@@ -1,23 +1,20 @@
 # API Documentation
 
 ## Notebooks
-`GET` - /notebooks
+`GET` - /notebooks/users/:userId
 * User sees all their Notebooks displayed on the page
 
-`POST` - /notebooks
+`POST` - /notebooks/users/:userId
 * User can create a new Notebook right from the notebooks page
-
-`PUT/PATCH` - /notebooks/:notebookId
-* User can update a Notebook's name/add notes to the Notebook
 
 `DELETE` - /notebooks/:notebookId
 * User can delete a Notebook they no longer wish to keep
 
 ## Notes
-`GET` - /notebooks/:notebookId/notes
+`GET` - /notes/users/:userId
 * User sees the notes stored in a given notebook id page
 
-`POST` - /notebooks/:notebookId/notes
+`POST` - /notes/users/:userId
 * User can post a new note from the give notebook id page
 
 `PUT/PATCH` - /notes/:noteId
