@@ -1,5 +1,5 @@
 ## Auth:
-`/login` - Lets a user sign into their account to view their data
+`/login` - Lets a user sign into their account to view their data.
 `/signup` - lets a user sign up for an account to start using the app
 
 ## Notes:
