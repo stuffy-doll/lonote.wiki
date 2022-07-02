@@ -1,3 +1,1 @@
-![LoNote-Schema](https://user-images.githubusercontent.com/97128550/175696138-8f4f7862-46ef-4d96-94ad-1e9790614767.png)
-
-* Red-bordered Task-List table is a TBD feature (To be done when my 2 full CRUDS are...)
+![LoNote-Schema-V3](https://user-images.githubusercontent.com/97128550/176984772-8590d62c-4a0b-4edd-9d5f-fe3e4fd0c193.png)
