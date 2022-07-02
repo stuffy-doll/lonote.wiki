@@ -9,7 +9,6 @@ store = {
         notebookId: {
             ...notebookData,
             notes: {...normalizedNotes}
-            tasks: {...normalizedTasks} // Tasks is a feature I will work on after my two full CRUDS are done
         },
         optionalOrderedList: []
     }
