@@ -1,5 +1,10 @@
 # MVP Features
 
+## Notes
+* Users are given a default notebook upon signup they can create notes in
+* Users can edit notes
+* Users can delete notes they don't need anymore
+
 ## Notebooks
 * Users can see a list of their notebooks once they log in
 * Users can create notebooks with their own names
