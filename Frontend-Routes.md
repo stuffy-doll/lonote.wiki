@@ -11,4 +11,3 @@
 ## Notebooks:
 
 `/notebooks` - Renders the notebooks a user has.
-`/notebooks/:notebookId` - Renders all of the notes contained in a specific notebook.
