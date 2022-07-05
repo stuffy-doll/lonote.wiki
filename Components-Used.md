@@ -1,0 +1,12 @@
+- Home component - Displays either a splash page, or a user's default notebook
+- Navigation - A nav bar component that changes depending on whether a session user exists or not
+- Login - Login form component
+- Signup - Signup form component
+- Notebooks - Notebooks page complete with a form and note list
+- NotebookForm - A component that displays a notebook form at the top of the Notebooks page
+- NoteList - A component that displays all notes in a given notebook
+- NoteForm - A form that let's users create new notes
+- EditNoteForm - A form that is toggled to allow users to edit their previously created notes
+- NotFound - A page rendered when a user visits non-existent/unauthorized links
+- Footer - A component that displays a footer at the bottom of each page
+- ProfileButton - A component that displays a profile button for each user
